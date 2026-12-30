@@ -7,10 +7,10 @@
 ![Slicers Filtered View](screenshots/Slicers_Filtered_view.png)
 
 ### 3. Pivot Table-1
-![Pivot Tables](screenshots/PIvot_Table_Baxkend_1.png)
+![Pivot Tables](screenshots/Pivot_Table_Backend_1.png)
 
 ### 4. Pivot Table-2
-![Pivot Tables](screenshots/PIvot_Table_Baxkend_1.png)
+![Pivot Tables](screenshots/Pivot_Table_Backend_2.png)
 
 ### 5. Cleaned Data
 ![Cleaned Data](screenshots/Cleaned_data.png)
