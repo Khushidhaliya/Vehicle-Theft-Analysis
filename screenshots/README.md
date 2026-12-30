@@ -1,16 +1,16 @@
-<img width="1892" height="892" alt="Cleaned_data" src="https://github.com/user-attachments/assets/346873bf-96c8-4018-8124-cdca0f3d92ef" />## Dashboard Screenshots
+## Dashboard Screenshots
 
 ### 1. Dashboard Overview
-![Dashboard Overview](screenshots/Vehicle Theft Analysis Dashboard - Copy.png)
+![Dashboard Overview](Vehicle%20Theft%20Analysis%20Dashboard%20-%20Copy.png)
 
 ### 2. Slicers Filtered View
-![Slicers Filtered View](screenshots/Slicers_Filtered_view.png)
+![Slicers Filtered View](Slicers_Filtered_view.png)
 
 ### 3. Pivot Table-1
-![Pivot Tables](screenshots/Pivot_Table_Backend_1.png)
+![Pivot Table-1](Pivot_Table_Backend_1.png)
 
 ### 4. Pivot Table-2
-![Pivot Tables](screenshots/Pivot_Table_Backend_2.png)
+![Pivot Table-2](Pivot_Table_Backend_2.png)
 
 ### 5. Cleaned Data
-![Cleaned Data](screenshots/Cleaned_data.png)
+![Cleaned Data](Cleaned_data.png)
