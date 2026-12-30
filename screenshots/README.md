@@ -7,7 +7,7 @@
 ![Slicers Filtered View](Slicers_Filtered_view.png)
 
 ### 3. Pivot Table-1
-![Pivot Table-1](Pivot_Table_Backend_1.png)
+![Pivot Table-1](Pivot_Table_Backend.png)
 
 ### 4. Pivot Table-2
 ![Pivot Table-2](Pivot_Table_Backend_2.png)
