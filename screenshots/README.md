@@ -10,7 +10,7 @@
 ![Pivot Table-1](Pivot_Table_Backend.png)
 
 ### 4. Pivot Table-2
-![Pivot Table-2](Pivot_Table_Backend2.png)
+![Pivot Table-2](Pivot_Table_Backend_2.png)
 
 ### 5. Cleaned Data
 ![Cleaned Data](Cleaned_data.png)
